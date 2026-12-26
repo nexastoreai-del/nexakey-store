@@ -1,3 +1,5 @@
+import KeyReveal from "./KeyReveal";
+
 export const dynamic = "force-dynamic";
 
 const SHARE_URL =
@@ -44,11 +46,9 @@ export default async function Bansos() {
       </div>
 
       <h2>API Key</h2>
+      <KeyReveal value="sk-aa32871afe7b79ca-c5ejeg-7c66bbe7" />
       <p>
-        <code>sk-aa3•••••••••••••••••••••••••bbe7</code>
-      </p>
-      <p>
-        Key lengkapnya menyusul, lagi disiapkan. Cek usage langsung di{" "}
+        Pencet gambar mata buat lihat key-nya. Cek usage langsung di{" "}
         <a href={SHARE_URL}>halaman usage</a>.
       </p>
 
