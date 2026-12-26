@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: nexakey-store
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: PAYMENT_MODE
+        value: dummy
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        sync: false
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: XROUTER_BASE_URL
+        sync: false
+      - key: XROUTER_MASTER_KEY
+        sync: false
