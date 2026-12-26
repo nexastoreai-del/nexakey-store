@@ -3,7 +3,7 @@ import KeyReveal from "./KeyReveal";
 export const dynamic = "force-dynamic";
 
 const SHARE_URL =
-  "https://rttjegg.abc-tunnel.us/share/1hHv2c2H6yP9NwGfD4kLmQzX";
+  "https://rttjegg.abc-tunnel.us/share/bNnhqGbbC4dhoXOVj3c4uzTq";
 const ENDPOINT = "https://rttjegg.abc-tunnel.us/v1";
 
 async function getUsage() {
@@ -47,10 +47,7 @@ export default async function Bansos() {
 
       <h2>API Key</h2>
       <KeyReveal value="sk-aa32871afe7b79ca-c5ejeg-7c66bbe7" />
-      <p>
-        Pencet gambar mata buat lihat key-nya. Cek usage langsung di{" "}
-        <a href={SHARE_URL}>halaman usage</a>.
-      </p>
+      <p>Pencet gambar mata buat lihat key-nya.</p>
 
       <h2>Usage</h2>
       {usage ? (
@@ -62,10 +59,7 @@ export default async function Bansos() {
           <li>Request: {usage.requests ?? "-"}</li>
         </ul>
       ) : (
-        <p>
-          Usage lagi nggak kebaca, cek langsung di{" "}
-          <a href={SHARE_URL}>halaman usage</a>.
-        </p>
+        <p>Usage lagi nggak kebaca, refresh halamannya.</p>
       )}
     </div>
   );
