@@ -302,3 +302,30 @@ a { color: var(--ink); }
   .status-box { padding: 20px; }
   .model-card { padding: 20px; }
 }
+
+/* Halaman bansos */
+.bansos { padding: 40px 0 64px; }
+.bansos-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--line); padding-bottom: 18px; margin-bottom: 48px; }
+.bansos-tag { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: var(--accent); color: var(--paper); padding: 4px 10px; }
+.bansos h1 { font-size: clamp(56px, 12vw, 110px); line-height: 0.95; letter-spacing: -0.04em; margin: 0 0 20px; }
+.bansos .accent { color: var(--accent); }
+.bansos-sub { font-size: 18px; color: var(--muted); max-width: 52ch; margin: 0 0 48px; }
+.bansos-block { border-top: 2px solid var(--line); padding: 24px 0 32px; }
+.bansos-block h2 { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 16px; }
+.bansos-code { display: block; background: var(--soft); border: 1px solid var(--line); padding: 16px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 15px; overflow-x: auto; white-space: nowrap; }
+.bansos .models { margin-top: 0; }
+.bansos .models span { font-size: 15px; padding: 10px 14px; }
+.key-row-reveal { display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; }
+.key-row-reveal code { flex: 1; min-width: 260px; background: var(--ink); color: var(--paper); padding: 16px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 15px; overflow-x: auto; white-space: nowrap; display: flex; align-items: center; }
+.key-btn { appearance: none; border: 2px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; font-weight: 700; padding: 0 18px; cursor: pointer; min-height: 52px; }
+.key-btn:hover { background: var(--ink); color: var(--paper); }
+.usage-bar { height: 14px; border: 2px solid var(--line); margin-bottom: 20px; }
+.usage-fill { height: 100%; background: var(--accent); min-width: 0; }
+.usage-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.usage-grid strong { display: block; font-size: 32px; letter-spacing: -0.02em; }
+.usage-grid span { color: var(--muted); font-size: 14px; }
+.bansos-foot { border-top: 2px solid var(--line); padding-top: 20px; color: var(--muted); font-size: 14px; }
+@media (max-width: 720px) {
+  .usage-grid { grid-template-columns: 1fr; gap: 12px; }
+  .bansos-sub { font-size: 16px; }
+}
