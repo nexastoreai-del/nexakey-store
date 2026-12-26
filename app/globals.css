@@ -329,3 +329,23 @@ a { color: var(--ink); }
   .usage-grid { grid-template-columns: 1fr; gap: 12px; }
   .bansos-sub { font-size: 16px; }
 }
+
+/* Tema elegan gelap */
+:root { --paper: #101014; --ink: #f2f0ea; --muted: #a8a49b; --line: #2c2c33; --accent: #d8b36a; --soft: #17171d; }
+body { background: var(--paper); color: var(--ink); }
+a { color: var(--ink); }
+.bansos-tag { background: var(--accent); color: #101014; }
+.bansos-code { background: var(--soft); border-color: var(--line); color: var(--ink); }
+.bansos .models span { border-color: var(--line); background: var(--soft); }
+.key-row-reveal code { background: #000; color: var(--ink); border: 1px solid var(--line); }
+.key-btn { background: transparent; border-color: var(--line); color: var(--ink); }
+.key-btn:hover { background: var(--accent); border-color: var(--accent); color: #101014; }
+.usage-bar { border-color: var(--line); background: var(--soft); }
+.usage-fill { background: var(--accent); }
+.home-dev { min-height: 100vh; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1.2rem; }
+.home-dev .brand { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+.home-dev .brand span { color: var(--accent); }
+.home-dev h1 { font-size: clamp(2.8rem, 9vw, 5.5rem); line-height: 1.02; letter-spacing: -0.03em; margin: 0; max-width: 12ch; }
+.home-dev p { font-size: 1.15rem; color: var(--muted); margin: 0; }
+.home-dev a.cta { border: 1px solid var(--accent); color: var(--accent); padding: 12px 20px; text-decoration: none; font-weight: 700; }
+.home-dev a.cta:hover { background: var(--accent); color: #101014; }
